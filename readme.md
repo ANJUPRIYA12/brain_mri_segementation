@@ -33,6 +33,20 @@ The model finds the whole tumour. It does not separate the tumour parts.
 
 A Dice score of 1 is a perfect match. Six test scans are too few to draw strong conclusions.
 
+## Experiment: what if one MRI type is missing?
+
+`brain_tumour_missing_mri.ipynb` extends the notebook above. It uses 100 scans (70 train, 15 validation, 15 test) and:
+
+1. trains a baseline U-Net on all four MRI types,
+2. tests it with each type set to zero, one at a time,
+3. trains a second U-Net that sees one random type hidden in about half of its training slices, and tests it the same way,
+4. makes a table, a bar chart and pictures of the worst cases,
+5. saves models and results to Google Drive after each step, and writes `report.md`.
+
+Hiding inputs during training is a known technique (modality dropout), not a new idea.
+
+The results of one run (on a CPU, not the Colab GPU) are in `results_cpu_run/`. See `results_cpu_run/report.md`.
+
 ## Next steps
 
 - Train on more scans.
