@@ -1,0 +1,10 @@
+# Google Colab already has all of these installed.
+# For a local run: pip install -r requirements.txt
+# Versions are the ones the results in results/ were made with.
+torch>=2.0          # tested with 2.16.0
+nibabel>=5.0        # tested with 5.5.0
+numpy>=1.24         # tested with 2.5.3
+pandas>=2.0         # tested with 3.0.5
+matplotlib>=3.7     # tested with 3.11.2
+scipy>=1.10         # tested with 1.18.1
+jupyter             # only needed to open the notebooks outside Colab
